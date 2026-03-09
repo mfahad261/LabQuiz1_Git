@@ -1,0 +1,83 @@
+Lab Quiz 1 Answers
+
+Question 1 – Git Repository Setup
+
+a) Initialize a new Git repository
+
+git init
+
+
+b) Add all files in the repository to the staging area
+
+git add .
+
+
+c) Commit the files with the message "Initial verification artifacts"
+
+git commit -m "Initial verification artifacts"
+
+
+d) Push the commit to the main branch on GitHub
+
+git push -u origin main
+
+
+
+Question 2 – Basic Git Commands
+
+a) Clone an existing GitHub repository to local machine
+
+git clone <https://github.com/mfahad261/lab-task>
+
+
+b) Check the status of files in the repository
+
+git status
+
+
+c) View the commit history of the repository
+
+git log
+
+
+
+Question 3 – GitHub Issues for Requirement Defects
+
+Requirement 1:
+"The system should respond quickly to user requests."
+
+Defect Type:
+Ambiguity / Non-verifiable
+
+Reason:
+The term "quickly" is vague and does not specify a measurable response time.
+
+
+Requirement 2:
+"The application must support many users at the same time."
+
+Defect Type:
+Ambiguity / Non-verifiable
+
+Reason:
+The term "many users" is unclear and not measurable.
+
+
+Example GitHub Issue Title:
+
+Requirement R1 is ambiguous – response time not defined
+
+
+Issue Description:
+
+Requirement ID: R1
+
+Defect Type: Ambiguity / Non-verifiable
+
+Description:
+The requirement states that the system should respond "quickly" to user requests. 
+However, the term "quickly" is not measurable and does not define a specific response time.
+
+Suggested Fix:
+Specify a measurable performance requirement such as:
+"The system should respond to user requests within 2 seconds."
